@@ -1,0 +1,25 @@
+# Tenfoot Notes
+
+> An independent, plain English guide to the free media center Kodi: what it plays, which devices run it, how to set it up and what to compare it with. Facts from kodi.tv and the official wiki, checked 16 December 2026.
+
+Independent guides to Kodi by Tenfoot Notes. Facts come from the vendor's pages on the date shown on each page.
+
+## Start
+- [Kodi download: which build to pick and how to install it](https://kodi-pc.github.io/download.html): Kodi download explained: free official builds for Windows, Android, macOS, Linux and Raspberry Pi, the stable 21.3 Omega release and install steps.
+
+## Decide
+- [Kodi review: a free media center for people who own their media](https://kodi-pc.github.io/review.html): Kodi review for 2026: what the free media center does well, its limits on Apple devices and remote streaming, the add-on risks, and a score of 8.3 out of 10.
+- [Kodi system requirements: minimum versions for every platform](https://kodi-pc.github.io/system-requirements.html): Kodi system requirements for 21.3 Omega: Windows 10 or later, Android 5.0 or later, macOS 10.13, iOS 9, webOS 4, Raspberry Pi, graphics and RAM.
+- [Is Kodi legal? What the project allows and what it bans](https://kodi-pc.github.io/is-it-legal.html): Is Kodi legal? The free media center is legal open source software. What makes some add-ons illegal, the banned add-on rules and how to stay safe.
+
+## Do it
+- [How to install Kodi add-ons from the official repository](https://kodi-pc.github.io/install-add-ons.html): How to install Kodi add-ons step by step: Install from repository, Install from zip file, the Unknown sources setting, updates and removing add-ons.
+- [How to add movies to Kodi: video sources, content types and scan](https://kodi-pc.github.io/add-media.html): How to add movies and TV shows to Kodi: Videos, Files, Add videos, Set content, information providers, folder naming and fixing titles the scan missed.
+
+## Compare
+- [Kodi vs Plex: a player on your TV or a server for every screen](https://kodi-pc.github.io/vs-plex.html): Kodi vs Plex: a free open source player against a media server with Plex Pass at $6.99 a month or $69.99 a year. Remote streaming, devices, live TV.
+- [Kodi vs Jellyfin: two open source projects that work together](https://kodi-pc.github.io/vs-jellyfin.html): Kodi vs Jellyfin compared: both free and open source, but one is a TV player and one a media server. Differences, setups and the two Jellyfin add-ons.
+- [Kodi alternatives: six media players and servers compared](https://kodi-pc.github.io/alternatives.html): Kodi alternatives compared: Plex and Emby servers, free Jellyfin, VLC for simple playback, Infuse for Apple devices and MediaPortal for a Windows TV PC.
+
+## Full text
+- [llms-full.txt](https://kodi-pc.github.io/llms-full.txt): every guide on this site in plain markdown

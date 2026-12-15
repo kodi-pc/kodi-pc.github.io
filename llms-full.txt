@@ -1,0 +1,908 @@
+# Tenfoot Notes: all guides
+
+# Kodi: the free media center for the movies, music and TV you own
+
+URL: https://kodi-pc.github.io/index.html
+Updated: 2026-12-16
+
+Kodi is a free, open source media center that turns a PC, a TV box or a Raspberry Pi into a browsable library of the media you already own. This guide covers what it does, where it runs, the current version and how to set it up, using facts from the official site and wiki.
+
+## Key facts
+
+- Price: Free, no paid edition
+- Licence: GPL 2.0 or later
+- Stable version: 21.3 Omega
+- Next version: 22 Piers, RC 2 since November 2026
+- Platforms: Windows, Android, Linux, macOS, iOS, tvOS, webOS, Raspberry Pi
+- Content included: None, you bring your own
+- Checked: 2026-12-16
+
+Kodi is a free, open source media center, overseen by the non profit Kodi Foundation, that plays and organises the movies, TV shows, music and photos you already own. It runs on Windows, Android, Linux, macOS, Raspberry Pi and more, uses an interface built for a TV and a remote, and ships with no content of its own. The current stable release is 21.3 Omega, and version 22 Piers is at release candidate 2.
+
+## What Kodi does
+
+Kodi is a media center: you point it at folders on your computer, a USB drive or a network share, and it builds a library of the films, series, albums and photos inside them. It fetches posters, cast lists, plot summaries and episode guides from online databases, so a folder of files becomes something you can browse from the sofa. The interface is designed to be read from across the room and works with a remote control, a game controller, a keyboard or a phone.
+Beyond playback, the app can show and record live TV through a PVR backend such as Tvheadend, MythTV, NextPVR or MediaPortal, run games through emulator add-ons, and change its whole look with a new skin. The home page counted 1,103 official add-ons on 16 December 2026. The [full review](review.html) weighs these features against the limits.
+- Movies and TV shows with artwork, cast and episode guides
+- A music library with playlists and party mixes
+- Photo slideshows on the TV
+- Live TV and recording through a PVR backend
+- Games through emulators, with game controller support
+- Skins, plus control from a web browser or the official phone remotes
+
+## Where it runs
+
+The official download page offers builds for Windows, Linux, Android, Raspberry Pi, macOS, iOS, tvOS and webOS. On Windows, Android, Linux and macOS it is an ordinary install. Apple TV, iPhone and LG televisions need sideloading, because the app is not in those stores. Minimum versions and hardware notes are on the [system requirements page](system-requirements.html).
+| Platform | How you install it | Note |
+|---|---|---|
+| Windows | Installer or Microsoft Store | Windows 10 or later |
+| Android | Google Play or APK | Android 5.0 or later |
+| Fire TV | Sideload the Android APK | No modification of the device needed |
+| macOS | Disk image for Intel or Apple Silicon | macOS 10.13 or later on Intel |
+| Linux | Distribution packages or Flatpak | Varies by distribution |
+| Raspberry Pi | LibreELEC, OSMC or XBian image | Boots straight into the media center |
+| iPhone, iPad | Sideload or jailbreak | Not in the App Store |
+| Apple TV | Jailbroken device | Not in the App Store |
+| LG TV (webOS) | LG Developer Mode | webOS 4 or later |
+
+## Current version and what comes next
+
+The stable line is version 21, Omega, and its latest point release is 21.3, announced in December 2025 with fixes such as HDR on Xbox One and Blu-ray playback on Linux. Version 22, Piers, has been in public testing since August 2025: three alphas, two betas, release candidate 1 on 10 October 2026 and release candidate 2 on 12 November 2026. The second release candidate merged over 200 pull requests aimed at game emulation, RetroAchievements, Blu-ray playback and HDR.
+The project recommends the stable release for normal use. Development builds sit next to it on each platform page for people who want to test and report bugs. The [download page](download.html) explains which file to pick and how to install it.
+
+## Free, open source and empty by design
+
+There is no paid edition, trial or subscription. The source code is on GitHub under the GPL 2.0 or later licence, and volunteers maintain the program, with donations and sponsors covering the running costs. The program was called XBMC before it took its current name.
+The official build contains no films, channels or music. You supply your own files, discs or recordings, or install add-ons that reach content its owners offer for free. Team Kodi does not endorse pirated content and bans the add-ons built for it from its forum, which is why [whether the app is legal](is-it-legal.html) depends on what you play rather than on the program.
+
+## How to get started
+
+The first hour follows the same order on every device. Once the program runs, the [guide to installing add-ons](install-add-ons.html) covers the official repository, and anyone who wants to watch outside the home should read [how it compares with Plex](vs-plex.html) before building a library.
+1. Check your device against the minimum requirements.
+2. Download the stable release for your platform from kodi.tv.
+3. Add a folder of movies or shows as a video source and let the library scan run.
+4. Install add-ons from the official repository for subtitles, live TV clients or a new skin.
+5. Add a server such as Plex or Jellyfin later if you need the library on phones or away from home.
+
+## Pages in this guide
+
+- Review: Strengths, limits and a score out of 10.
+- Download: Which build to pick, what you get and the install steps.
+- System requirements: Minimum system versions and hardware for each platform.
+- Is it legal: What the project allows, what it bans and how to stay safe.
+- Install add-ons: The official repository, zip files and the Unknown sources setting.
+- Add your media: Video sources, content types and the library scan.
+- Compared with Plex: Player against server, and the Plex Pass prices.
+- Compared with Jellyfin: Two open source projects and the add-ons that connect them.
+- Alternatives: Six other media players and servers and what each is for.
+
+> Your files, your screen, no subscription.
+It plays what you own and presents it like a streaming service.
+
+
+## FAQ
+
+**Is Kodi free?**
+
+Yes. The program is free and open source under the GPL 2.0 or later licence, with no paid edition, trial or subscription. Volunteers maintain it, and the project is funded by donations and sponsors.
+
+**What is the latest version of Kodi?**
+
+The latest stable release is 21.3 Omega, announced in December 2025. Version 22 Piers reached release candidate 2 on 12 November 2026 and is offered as a development build, not as the recommended download.
+
+**Does Kodi come with movies or channels?**
+
+No. The official build contains no content at all. You add your own files, discs or TV recordings, or install add-ons that give access to content its owners offer for free.
+
+**What devices can run Kodi?**
+
+The download page lists Windows, Linux, Android, Raspberry Pi, macOS, iOS, tvOS and webOS. Apple TV, iPhone and LG televisions need sideloading because the app is not in their stores.
+
+**Who makes the program?**
+
+Volunteer developers write the code, and the Kodi Foundation, a non profit technology consortium, oversees the project. It was called XBMC before it was renamed.
+
+**Can I control it from my phone?**
+
+Yes. The project publishes two free, open source remote apps: Kore for Android and Official Kodi Remote for iOS. The media center can also be controlled from a web browser.
+
+## Sources
+
+- [Kodi home page: features, platforms and official add-on count](https://kodi.tv/)
+- [Kodi news: prerelease announcements for version 22 Piers](https://kodi.tv/blog/tag/prerelease/)
+- [Kodi 21.3 Omega release announcement](https://kodi.tv/article/kodi-21-3-omega-release/)
+- [Kodi source code licence file on GitHub (GPL 2.0 or later)](https://github.com/xbmc/xbmc/blob/HEAD/LICENSE.md)
+
+
+---
+
+# Kodi download: which build to pick and how to install it
+
+URL: https://kodi-pc.github.io/download.html
+Updated: 2026-12-16
+
+The Kodi download is free on kodi.tv for every platform. This page explains the stable and development builds, what you get, the install steps for Windows and Android, and which devices need sideloading.
+
+## Key facts
+
+- Current stable: 21.3 Omega
+- Price: Free, no licence key
+- Windows: Installer or Microsoft Store
+- Installer size: Not listed on kodi.tv
+- Development build: 22 Piers RC 2
+- Checked: 2026-12-16
+
+Get the Kodi download only from the official kodi.tv download page: choose your platform and take the stable release, currently 21.3 Omega. It is free, needs no account or licence key, and installs like any other program on Windows, Android, macOS and Linux. iPhone, Apple TV and LG TV owners must sideload it because it is not in those app stores.
+
+## What you get
+
+The Kodi download is the complete program with nothing locked: no trial period, no paid upgrade and no account to create. It includes the library, the player, the TV guide for PVR backends and access to the official add-on repository. It does not include any films, music or channels: the download page states plainly that you provide your own content, and [what that means for add-ons](is-it-legal.html) is explained separately.
+The installer size is not given on the download page, and the project does not publish a disk space figure, so check the size your browser shows before you start.
+- Free and open source under GPL 2.0 or later
+- Stable and development builds for every platform
+- Official remotes: Kore for Android, Official Kodi Remote for iOS
+- No content included
+- Installer size not stated on the download page
+
+## Stable or development build
+
+Each platform page offers a final release and one or more development builds. The project recommends the stable release for normal users, which today is 21.3 Omega. The development build is version 22 Piers, at release candidate 2 since 12 November 2026; it is meant for testing, and the team was still tracking bugs when it left beta.
+Older versions are kept on the project's mirror site, but the team does not recommend them, and development of version 20 Nexus has ended. Check your device first: the [minimum versions per platform](system-requirements.html) decide whether the current build will start at all.
+
+## Install on Windows
+
+The wiki lists Windows 10 as the minimum and Windows 11 as recommended.
+1. Open the download page: Go to kodi.tv, choose Download, then Windows.
+2. Pick the installer or the Store: Take the 64 bit installer if you want to decide when to update, or the Microsoft Store version, which updates itself. The wiki says the program is otherwise the same.
+3. Get past SmartScreen if it appears: If Windows blocks the new file, click More info and then Run anyway, as the wiki describes.
+4. Run the setup: Accept the licence and choose a folder. Choose a custom folder only if you want a portable install that keeps its data next to the program.
+5. Start the program: Open it from the Start menu. The home screen is empty until you add your first video source.
+
+## Android, Fire TV, Apple devices and LG TVs
+
+On Android phones, tablets and TV boxes the app is on Google Play under the Kodi Foundation, or you can take the APK from kodi.tv. The 21.3 announcement explains that a new Google Play rule on 16 KB memory pages held up the Android release, so the store version can lag behind the other platforms. Amazon Fire TV devices allow sideloading without any modification: the wiki's guide has you enable ADB debugging and apps from unknown sources, then install the APK with the Downloader app or from a computer.
+Apple and LG devices take more work. On iPhone and iPad you sideload the app file with your Apple account or install it on a jailbroken device, and the wiki's Apple TV guide needs a jailbroken box. LG televisions on webOS 4 or later take the IPK file through LG's Developer Mode app and the DevMode Manager on a computer, because the app is not in the LG Content Store.
+
+## Updating to a new release
+
+The Microsoft Store version updates itself. With the installer, you download the new release and run it over the existing install. Before a major upgrade the wiki advises three checks: back up your data, confirm the device still meets the requirements, and make sure your add-ons and skins support the new version.
+Settings, library and add-ons live in the userdata folder, which for a standard Windows install is %APPDATA%\Kodi\userdata. A copy of that folder made before the upgrade lets you return to the previous state if something breaks.
+
+## After the install
+
+The first launch opens an empty home screen. Add a video source so the library fills up, then browse the official repository for add-ons such as subtitles or a live TV client. The guides on [building your library](add-media.html) and [installing add-ons safely](install-add-ons.html) cover both jobs.
+
+## FAQ
+
+**Is the Kodi download free?**
+
+Yes. Every build on kodi.tv is free, with no trial, account or licence key. The project accepts donations but does not require them.
+
+**Where is the safe place to download Kodi?**
+
+Use kodi.tv or the official store listings it points to, such as the Microsoft Store and Google Play. Builds from other sites can come bundled with third party add-ons, and the official forum does not support setups that include banned add-ons.
+
+**How big is the installer?**
+
+The download page does not state a file size, and the project publishes no disk space figure. Your browser shows the size when the download starts, and the library database and artwork cache grow later as you add media.
+
+**Should I use the Microsoft Store version or the installer?**
+
+The wiki says the program is the same in both. The Store version updates itself automatically, while the installer from kodi.tv lets you choose when to move to a new release.
+
+**Can I install version 22 Piers now?**
+
+Yes, as a development build from the same platform pages. It reached release candidate 2 on 12 November 2026, and the project still recommends the stable 21.3 release for normal use.
+
+**Is the app in the Apple App Store?**
+
+No. On iPhone and iPad you sideload it with your own Apple account or install it on a jailbroken device. The wiki's Apple TV guide also needs a jailbroken device.
+
+## Sources
+
+- [Kodi 21.3 Omega release announcement, including the Google Play note](https://kodi.tv/article/kodi-21-3-omega-release/)
+- [Kodi wiki: userdata folder locations](https://kodi.wiki/view/Userdata)
+
+
+---
+
+# Kodi review: a free media center for people who own their media
+
+URL: https://kodi-pc.github.io/review.html
+Updated: 2026-12-16
+
+This Kodi review looks at version 21.3 Omega: the library, playback, live TV, add-ons and games, and the limits that matter before you put it on the TV.
+
+## Key facts
+
+- Score: 8.3 / 10
+- Price: Free
+- Best for: A TV library of files you own
+- Weak spots: Apple devices, remote streaming
+- Version reviewed: 21.3 Omega
+- Checked: 2026-12-16
+
+Kodi scores 8.3 out of 10. It is a very complete free way to turn your own files into a library for the TV, with live TV, music, photos and games in one interface and nothing to pay. It loses points for sideloading on Apple devices and LG TVs, no built in streaming outside the home, and an add-on scene where you must judge third party sources yourself.
+
+## Verdict (8.3/10)
+
+Install it if your films, series and music live on a drive or a NAS and you want them on the TV with artwork and episode guides, at no cost. Look at a server such as Plex or Jellyfin instead, or alongside it, if you need the same library on a phone away from home.
+
+## Library and playback
+
+In this Kodi review the library is the main reason to install the program. You add a folder as a source, tell it what the folder contains, and an information provider fills in posters, fan art, plot, cast and episode lists. Movies, TV shows and music each get their own views, with watched status, resume points and playlists. The scan depends on tidy file names, and the wiki suggests checking the Event Log for titles it could not match.
+Playback covers almost every common audio and video format from local disks, USB drives and network shares. Version 21.0 added Dolby Vision profile conversion on the fly, 21.3 brought HDR on Xbox One, and the version 22 release candidates continue the work on HDR and Blu-ray playback.
+
+## What else is in the box
+
+The media center does more than play films. These are the features the project itself highlights, each available in the free build.
+- Live TV and recording: PVR clients for Tvheadend, MythTV, NextPVR, MediaPortal and others add a TV guide and recordings, if you run a backend with a tuner.
+- Music: A music library with artwork, playlists and party mixes, plus internet radio through add-ons.
+- Games: Emulator add-ons and game controller support. Version 22 expands RetroAchievements support and sorts video shaders into categories.
+- Skins: The whole interface can be replaced with a skin from the official repository.
+- Remotes: Kore for Android, Official Kodi Remote for iOS, or any web browser on the network.
+- Add-ons: 1,103 official add-ons on 16 December 2026, from subtitles and information providers to PVR clients.
+
+## Platforms and setup effort
+
+Setup is easy on Windows, Android, macOS, Linux and Raspberry Pi, where you install a normal package or write a ready made system such as LibreELEC or OSMC to a memory card. It is harder elsewhere. The app is not in the Apple App Store, so iPhone and iPad need sideloading with your Apple account or a jailbreak, the wiki's Apple TV guide needs a jailbroken box, and LG televisions need Developer Mode. The [system requirements](system-requirements.html) page lists the minimums for each platform.
+Expect to spend an evening on the first configuration: sources, content types, information provider settings and perhaps a PVR backend. None of it is hard, but none of it happens by itself either.
+
+## Add-ons: power and risk
+
+The official repository is maintained by the project and is enabled by default. Anything outside it requires switching on Unknown sources, and the warning on that setting says add-ons get access to your personal data and that you take sole responsibility for the result.
+Some unofficial add-ons exist to stream pirated content. The project bans them from its forum and says its aim is to keep its trademark from being tied to piracy. The [add-on guide](install-add-ons.html) sticks to the safe route through the official repository.
+
+## What it does not do
+
+It is a player, not a streaming server. There is no account based service that sends your library to a phone on mobile data, which is exactly what Plex and Jellyfin are built for; the [comparison with Plex](vs-plex.html) covers that trade. There is no official content, no vendor help desk, and each device keeps its own library unless you set up sharing between them. Help comes from the forum and the wiki.
+If those limits rule it out, the page of [other media players and servers](alternatives.html) lists six options. If they do not, the [download guide](download.html) shows which build to pick.
+
+## Pros and cons
+
+Pros:
+- Free and open source, no account or subscription
+- Library with posters, cast and episode guides
+- Live TV, music, photos and games in one interface
+- Runs on Windows, Android, Linux, macOS and Raspberry Pi
+- Official remote apps for Android and iOS
+- Large official add-on repository
+Cons:
+- Not in the Apple App Store or the LG Content Store
+- No built in streaming outside the home
+- Library quality depends on file naming
+- Third party add-ons can be unsafe or infringing
+- Help comes from a forum, not a support desk
+
+
+## FAQ
+
+**Is Kodi worth using in 2026?**
+
+Yes, if you keep movies, series or music as files and want them on a TV with proper artwork and episode guides. It costs nothing, and the stable 21.3 release runs on most computers and TV boxes. If you mostly watch paid streaming services, it adds little.
+
+**Is the program safe?**
+
+The official build from kodi.tv and the official repository are safe to install. The risk comes from third party add-ons installed through Unknown sources, which get access to your personal data according to the program's own warning.
+
+**What are the main downsides?**
+
+It needs sideloading on iPhone, Apple TV and LG TVs, it does not stream your library outside the home, and the library depends on well named files. Support comes from the community forum and the wiki, not a help desk.
+
+**Does Kodi need a subscription?**
+
+No. There is no subscription, paid edition or account. Some add-ons connect to paid services you already subscribe to, but the program itself is free.
+
+**Can it record live TV?**
+
+Yes, through a PVR client add-on connected to a backend such as Tvheadend, MythTV or NextPVR. You need a TV tuner and the backend software; the media center provides the guide, playback and recording controls.
+
+**How does it compare with Plex?**
+
+The media center plays files directly on the device you watch on, while Plex runs a server that streams to many apps, including outside the home with a paid pass. The two can also run side by side on the same media folders.
+
+## Sources
+
+- [Kodi home page: feature overview, platforms and add-on count](https://kodi.tv/)
+- [Kodi 21.0 Omega release announcement](https://kodi.tv/article/kodi-21-0-omega-release/)
+- [Kodi 22 Piers RC 2 announcement](https://kodi.tv/article/kodi-22-piers-rc-2/)
+- [Kodi wiki: add-on settings and the Unknown sources warning](https://kodi.wiki/view/Settings/System/Add-ons)
+- [Kodi wiki: official forum rules and piracy policy](https://kodi.wiki/view/Official:Forum_rules)
+
+
+---
+
+# Kodi system requirements: minimum versions for every platform
+
+URL: https://kodi-pc.github.io/system-requirements.html
+Updated: 2026-12-16
+
+The Kodi system requirements are modest: a supported system version, a graphics chip with OpenGL or DirectX acceleration and 1 to 2 GB of RAM. This page lists the minimums per platform from the official wiki.
+
+## Key facts
+
+- Windows: 10 or later, 11 recommended
+- Android: 5.0 or later
+- macOS: 10.13 or later; Apple Silicon build too
+- iOS, iPadOS: iOS 9.0, iPadOS 13.1 or later
+- RAM: 1 GB appliance, 2 GB PC
+- Graphics: OpenGL, OpenGL ES or DirectX
+- Checked: 2026-12-16
+
+Kodi 21.3 needs Windows 10 or later, Android 5.0 or later, or macOS 10.13 or later, plus a graphics chip with OpenGL, OpenGL ES or DirectX acceleration. The wiki suggests 1 GB of RAM for a dedicated media box and 2 GB for a computer that does other work. iPhone needs iOS 9.0 or later, LG TVs need webOS 4 or later, and Apple TV needs a jailbreak.
+
+## Minimum requirements by platform
+
+These Kodi system requirements come from the official wiki pages for each platform, read on 16 December 2026. Wiki pages can lag behind releases, so treat each figure as the floor for the stable 21.3 release, not a promise of smooth 4K playback.
+| Platform | Minimum | Install route |
+|---|---|---|
+| Windows | Windows 10 (11 recommended), x86 processor with SSE2 | Installer or Microsoft Store |
+| Android | Android 5.0, x86 or NEON capable ARM processor | Google Play or APK |
+| Fire TV | Same as Android | Sideload the APK |
+| macOS | 10.13 or later on Intel; separate Apple Silicon build | Disk image |
+| Linux | Not stated on the wiki pages checked | Distribution packages or Flatpak |
+| Raspberry Pi | Pi 2, 3, 4 and 400 named in the wiki guide | LibreELEC, OSMC, XBian or Arch Linux ARM |
+| iPhone, iPad | iOS 9.0, iPadOS 13.1 | Sideload or jailbreak |
+| Apple TV | Apple TV HD or 4K, jailbroken | Jailbreak and install a package |
+| LG TV | webOS 4 or later, not K5LP models | LG Developer Mode |
+| Xbox | Xbox One family (HDR since 21.3) | Microsoft Store |
+
+## Processor, graphics and memory
+
+Graphics matter more than raw processor speed. The wiki says the program needs GPU acceleration through OpenGL, OpenGL ES or DirectX, because the whole interface is drawn by the graphics chip. On Windows the processor must support SSE2; on Android it needs an x86 chip or an ARM chip with NEON. Nvidia Tegra 3 and newer are fully supported, while Tegra 2 and older are not.
+For memory, the wiki suggests 1 GB of RAM for a machine used only as a media appliance and 2 GB for a Windows computer that also does other work. It does not publish a disk space figure, and the artwork cache grows with the size of your library.
+For 4K, HDR and Dolby Vision, what counts is hardware video decoding on your particular device. The wiki gives no single list of capable chips, so check the notes for your box or processor before buying hardware for it.
+
+## Apple devices: the hard case
+
+The program is not in the App Store. For iPhone and iPad the wiki lists three routes for version 21.3: sideload the app file with a tool such as Sideloadly and your Apple account, build and sign it yourself with Xcode on a Mac, or install a package on a jailbroken device. With a free Apple account the signature expires, so you reinstall it every 7 days.
+On Apple TV the wiki's guide covers the HD and 4K models and uses a jailbroken device. Apple TV 3 is not supported at all, and support for Apple TV 2 ended with version 15. On a Mac there are separate builds for Intel and Apple Silicon; the wiki's minimum of macOS 10.13 was written for Intel Macs.
+
+## Smart TVs, Fire TV and Raspberry Pi
+
+LG televisions on webOS 4 or later, except K5LP based models, can run the app, but it is not in the LG Content Store. You create an LG developer account, install the Developer Mode app on the TV, and push the IPK file from a computer on the same network with DevMode Manager. The download page lists no Samsung or other TV systems.
+Fire TV sticks and boxes allow sideloading without any modification; the wiki starts by enabling ADB debugging and apps from unknown sources in the developer settings. On a Raspberry Pi the usual route is a system built around the media center: the wiki lists LibreELEC, OSMC and XBian as the easy choices and Arch Linux ARM for advanced users. Its package notes name the Pi 2, 3, 4 and 400, so check the LibreELEC or OSMC site for the Pi 5.
+
+## Before you install
+
+If your device meets these minimums, take the stable build from the [download page](download.html). If it does not, an older release on the mirror site may still run, though the team does not recommend old builds and no longer fixes them. The [review](review.html) covers what you get once it runs.
+A device that cannot run the app may still play your library through a server and its own client app. The [Jellyfin comparison](vs-jellyfin.html) explains the server route, and the [list of alternatives](alternatives.html) includes players made for Apple devices.
+
+## FAQ
+
+**Does Kodi run on Windows 7 or 8?**
+
+The wiki's Windows page lists Windows 10 as the minimum and Windows 11 as recommended. Older releases on the mirror site may run on older Windows, but the team does not recommend them and development of those lines has ended.
+
+**What Android version does Kodi need?**
+
+The wiki's hardware page gives Android 5.0 or later, on an x86 processor or an ARM processor with NEON. Fire TV devices run Android and take the same APK.
+
+**Can it run on an Apple TV?**
+
+Only on a jailbroken Apple TV HD or 4K, according to the wiki's install guide, because the app is not in the App Store. Apple TV 3 is not supported at all.
+
+**Can I install it on a Samsung TV?**
+
+Samsung's TV system is not on the download page's platform list, which names webOS for LG but nothing for Samsung. A Fire TV stick, an Android TV box or a Raspberry Pi connected to the TV is the practical way round it.
+
+**How much RAM is needed?**
+
+The wiki suggests 1 GB for a dedicated media device and 2 GB for a Windows computer that also runs other programs. It does not publish a separate figure for 4K playback.
+
+**Does Kodi support the Raspberry Pi 5?**
+
+The wiki's Raspberry Pi guide names models up to the Pi 4 and 400 and does not mention the Pi 5. Check the current LibreELEC or OSMC release notes before you buy hardware.
+
+## Sources
+
+- [Kodi wiki: supported hardware](https://kodi.wiki/view/Supported_hardware)
+
+
+---
+
+# Is Kodi legal? What the project allows and what it bans
+
+URL: https://kodi-pc.github.io/is-it-legal.html
+Updated: 2026-12-16
+
+Is Kodi legal? The program itself is legal open source software. What can make its use illegal is the content you play, and this page explains where the project draws that line.
+
+## Key facts
+
+- Program: Legal, GPL 2.0 or later
+- Content included: None
+- Official repository: On by default
+- Unknown sources: Off by default
+- Pirated content: Not endorsed by the project
+- Checked: 2026-12-16
+
+Yes, Kodi is legal: it is free, open source media player software, and installing it breaks no law. It ships with no content. Using it becomes a legal problem only when you play content you have no right to, usually through unofficial add-ons that the project bans from its forum and does not endorse.
+
+## The program is legal software
+
+Is Kodi legal to download and install? Yes. It is open source software under the GPL 2.0 or later licence, published by a non profit foundation and distributed through its own site, the Microsoft Store and Google Play. Owning or running a media player is no more a legal issue than owning a DVD player. The [review](review.html) covers what the program actually does.
+The official build contains no films, series, music or channels. The download page says you provide your own content from local or network storage, discs or other media you own, and that add-ons may give access to content that its owner offers for free on its own site. It adds that the project does not endorse or approve pirated content that would otherwise have to be paid for.
+This page is general information, not legal advice. Copyright law differs from country to country.
+
+## Where the legal question starts: add-ons
+
+Add-ons are small programs that extend the player. Those in the official repository are maintained by the project and installed through the Add-ons menu. Anything else, a zip file or a third party repository, installs only after you turn on Unknown sources in Settings, System, Add-ons. The warning shown there says the add-on gets access to your personal data and that you accept sole responsibility for data loss, unwanted behaviour or damage to your device.
+Some unofficial add-ons stream films, sports and TV channels without permission from the rights holders. Watching those streams can break copyright law where you live, and the add-on that delivers them runs with access to your data, exactly as the program's own warning describes.
+
+## What the project bans
+
+The official forum closes any thread that deals directly with, or links to, add-ons, sites or services that infringe US copyright. It removes links to pirated content and requests for where to find it. A repository that carries a banned add-on counts as banned even if it also carries legitimate ones, and anyone with banned add-ons installed is not eligible for help on the forum.
+The policy has limits worth knowing. It covers only the project's own sites, and the team states that nobody will be prevented from installing add-ons from any source. Its stated position on piracy itself is neutral; what it defends is its trademark, so that the name is not tied to piracy. The banned list is not complete either: an add-on missing from it can still break the rules.
+- Threads about piracy add-ons are closed
+- Links to pirated content are removed
+- Repositories hosting banned add-ons count as banned
+- Users with banned add-ons get no forum support
+- Fair use exceptions cover test samples, artwork and subtitles
+
+## Preloaded boxes and modified builds
+
+TV boxes sold with a modified build and add-ons already set up for free films or live sports are exactly what the piracy rules target. They are not official builds, the forum will not support them, and their add-ons can stop working without notice. A clean install from the official site gives you the same player without that baggage; the [download guide](download.html) shows the official route for each platform.
+
+## How to keep your setup legal and safe
+
+Five habits keep the media center on the right side of the line and protect your data at the same time.
+1. Install only from kodi.tv or the official store listings it links to.
+2. Get add-ons from the official repository through the Add-ons menu.
+3. Leave Unknown sources off unless you trust a specific add-on author.
+4. Use add-ons only for services that publish their own content legally, free or paid.
+5. Play files you have the rights to: your own recordings and media you bought.
+The [add-on guide](install-add-ons.html) walks through the official repository step by step. If what you want is your own library on every screen, a media server is a legal route too; see [how the player compares with Plex](vs-plex.html).
+
+## FAQ
+
+**Is it illegal to have Kodi installed?**
+
+No. It is open source media player software published by a non profit foundation and offered through the Microsoft Store and Google Play. Installing or owning it is legal; the legal question only concerns what you watch with it.
+
+**Can you get in trouble for using it?**
+
+Not for the program itself. Streaming or downloading copyrighted films, series or sports without permission through unofficial add-ons can be illegal under copyright law where you live. This page is general information, not legal advice.
+
+**Does it come with free movies?**
+
+No. The official build has no content at all. Free legal films and TV come only through add-ons for services that offer them, which you choose and install yourself.
+
+**Which add-ons are legal?**
+
+Those in the official repository are the safe starting point, since the project maintains it and bans piracy add-ons from its forum. For anything else, check who publishes the content: if the rights holder offers it on its own site, an add-on for it is fine; a free stream of a paid channel is not.
+
+**Is the program safe to install?**
+
+The official build from kodi.tv and the official repository are safe. The risk comes from third party add-ons and preloaded boxes, which the program's own warning says get access to your personal data.
+
+**Do I need a VPN for Kodi?**
+
+Not for legal use. The program, the official repository and your own files need no VPN. A VPN also does not make an infringing stream legal.
+
+## Sources
+
+- [Kodi wiki: official forum rules and piracy policy](https://kodi.wiki/view/Official:Forum_rules)
+- [Kodi forum: official piracy policy](https://forum.kodi.tv/showthread.php?tid=119117)
+- [Kodi wiki: add-on settings and the Unknown sources warning](https://kodi.wiki/view/Settings/System/Add-ons)
+- [Kodi source code licence file on GitHub](https://github.com/xbmc/xbmc/blob/HEAD/LICENSE.md)
+
+
+---
+
+# How to install Kodi add-ons from the official repository
+
+URL: https://kodi-pc.github.io/install-add-ons.html
+Updated: 2026-12-16
+
+How to install Kodi add-ons the safe way: from the official repository in a few clicks, plus what the Install from zip file option and the Unknown sources setting do.
+
+## Key facts
+
+- Menu: Add-ons > Install from repository
+- Official add-ons: 1,103 on 16 December 2026
+- Zip installs: Need Unknown sources
+- Unknown sources: Settings > System > Add-ons
+- Zip updates: Only if hosted in a repository
+- Checked: 2026-12-16
+
+To install Kodi add-ons, open Add-ons, open the add-on browser, choose Install from repository, then the Kodi Add-on repository, a category and the add-on, and select Install. The official repository is built in and needs no settings change. Add-ons from zip files or other repositories need Unknown sources switched on in Settings, System, Add-ons, which the program warns gives them access to your personal data.
+
+## What add-ons are
+
+Before learning how to install Kodi add-ons, it helps to know what they are: small programs that extend the media center. There are video and music add-ons for online services, PVR clients for live TV, information providers that fetch artwork and plot, subtitle services, skins, screensavers, weather and game emulators. The official repository is maintained by the project and installed by default, and the home page counted 1,103 official add-ons on 16 December 2026.
+The clicks matter less than the source. The repository you pick decides who wrote the code that will run with access to your data.
+
+## Install from the official repository
+
+This route works the same on every platform and needs no change to the settings.
+1. Open Add-ons: From the home screen, select Add-ons in the side menu.
+2. Open the add-on browser: Select the open box icon at the top of the Add-ons screen.
+3. Choose Install from repository: With no other repositories installed, this opens the Kodi Add-on repository directly; otherwise pick it from the list.
+4. Pick a category and an add-on: Browse a category such as Video add-ons, Music add-ons, Subtitles or PVR clients, then select an add-on to read its description.
+5. Select Install: Confirm any extra components it asks for. The add-on then appears in its category and updates from the repository.
+
+## Install from zip file and Unknown sources
+
+A zip file from a developer's own site, or a third party repository delivered as a zip, uses Install from zip file in the same add-on browser. The program blocks it until you switch on Unknown sources in Settings, System, Add-ons, and it offers to take you there on the first attempt. You must then accept a warning: the add-on gets access to the personal data on your device, and you take sole responsibility for data loss, unwanted behaviour or damage.
+After that, browse to the zip on local storage or a network share and select it. An add-on installed this way does not update itself unless its updates are hosted in a repository on a remote server, so installing a repository zip rather than a bare add-on zip is what keeps updates coming. If an add-on from outside the official repository fails, the wiki says to contact its author, not the project.
+
+## Which sources to trust
+
+Stay with the official repository where you can. Some well known projects publish their own repositories, for example Jellyfin for its two client add-ons, explained in the [Jellyfin comparison](vs-jellyfin.html). Avoid repositories that promise free films, sports or live channels: the project bans them from its forum, and anyone running them loses forum support. The page on [whether the program is legal](is-it-legal.html) explains those rules.
+
+## Updates, disabling and removing
+
+Update behaviour is set in Settings, System, Add-ons under Updates, where you can install updates automatically, be notified without installing, or never check. A second option decides whether official add-ons may be updated from official repositories only or from any repository.
+To disable or remove an add-on, open My add-ons in the add-on browser, select it and choose Disable or Uninstall. Disabling keeps its settings for later; uninstalling removes it.
+Before adding many extras, make sure the base install works: the [download guide](download.html) covers the stable build, and [adding your own media](add-media.html) is usually the first job.
+
+## FAQ
+
+**Where is Install from zip file?**
+
+It is in the add-on browser, opened from the open box icon on the Add-ons screen, next to Install from repository. It stays blocked until Unknown sources is turned on in Settings, System, Add-ons.
+
+**Why won't Kodi let me install from a zip file?**
+
+Unknown sources is off by default. Turn it on in Settings, System, Add-ons and accept the warning, or follow the prompt the program shows on your first attempt.
+
+**Do add-ons update automatically?**
+
+Add-ons from a repository update according to the Updates setting in Settings, System, Add-ons. A bare add-on installed from a zip file does not update itself unless its updates are hosted in a repository.
+
+**Are add-ons in the official repository safe?**
+
+They come from the project's own repository, which is installed by default and carries no piracy add-ons. Any add-on can still have bugs, so install only what you need.
+
+**How do I remove an add-on?**
+
+Open My add-ons in the add-on browser, select the add-on and choose Uninstall. Choose Disable instead if you want to keep its settings for later.
+
+**Do I need add-ons to use Kodi?**
+
+No. Playing and organising your own files works without extra add-ons, because the default information providers come with the program. Add-ons add features such as live TV, subtitles or a new skin.
+
+## Sources
+
+- [Kodi wiki: add-on manager](https://kodi.wiki/view/Add-on_manager)
+- [Kodi wiki: add-on settings, Unknown sources and updates](https://kodi.wiki/view/Settings/System/Add-ons)
+- [Kodi home page: official add-on count](https://kodi.tv/)
+- [Jellyfin documentation: Kodi add-ons and their repository](https://jellyfin.org/docs/general/clients/kodi/)
+
+
+---
+
+# How to add movies to Kodi: video sources, content types and scan
+
+URL: https://kodi-pc.github.io/add-media.html
+Updated: 2026-12-16
+
+How to add movies to Kodi so they appear with posters and plot: add the folder as a video source, set its content type, keep or change the information provider and let the library scan. TV shows work the same way.
+
+## Key facts
+
+- Menu: Videos > Files > Add videos
+- Content types: Movies, TV shows, music videos
+- Scan time: About 30 seconds per movie
+- Missed titles: Check the Event Log
+- Sources: Local, USB or network folders
+- Checked: 2026-12-16
+
+To add movies to Kodi, open Videos, then Files, then Add videos, browse to the folder and confirm. Set the content type to Movies or TV shows, keep or change the information provider, and answer Yes to the scan. The wiki estimates about 30 seconds per movie, so a large collection can take more than an hour.
+
+## Before you start: name your files
+
+How to add movies to Kodi is mostly a question of file names. The information provider matches each film to an online database by title and year, and each episode by show, season and episode number. Clean names avoid most mismatches. For films, one folder per title is the safest layout, and one of the provider settings can require movies to sit in separate folders that match the title.
+- Movies: Title (Year), for example Movie Title (2024), each in its own folder
+- TV shows: one folder per show, with season and episode in each file name, for example S01E02
+- Keep movies and TV shows in separate top folders
+- Network folders must be reachable from the device every time it starts
+
+## Add the folder as a video source
+
+The same steps work for a local disk, a USB drive or a network share.
+1. Open Videos, then Files: From the home screen select Videos, then Files.
+2. Choose Add videos: Select Add videos, then Browse, and go to the folder on the local disk, the USB drive or the network share.
+3. Name the source: Accept the suggested name or type your own. The name is only a label, but keep each one unique so the sources are easy to manage.
+4. Set content: Under This directory contains, choose Movies or TV shows. The information provider is chosen on the same screen, and the default suits most libraries.
+5. Scan: Answer Yes when asked to scan. Matched items get metadata and artwork and appear under Movies or TV shows on the home screen.
+
+## How long the scan takes and what to check
+
+The wiki estimates about 30 seconds per movie, so a library of 400 movies can take more than an hour on the first scan. Later scans only look for new files. If you answered No at the prompt, start the scan later from the context menu of the source.
+When the scan finishes, open the Event Log to see which items were skipped. Missing titles usually come from file or folder names the provider could not match: rename them and scan again. A title matched to the wrong film can be refreshed from its information screen.
+
+## Keeping the library current
+
+New files are not picked up until the library is updated. Run Update library from the context menu of the Movies or TV shows section, or turn on the option to update the library on startup in the media settings.
+Removed files stay listed until you clean the library; the Clean library action in the same settings drops entries whose files are gone. If several devices in the house play from the same folders, each keeps its own library and watched status unless you set up sharing between them.
+
+## What to do next
+
+With the library in place, add subtitles, a live TV client or a new skin from the official repository; the [add-on guide](install-add-ons.html) shows how. If you want the same library on phones outside the home, a server is the missing piece: compare the [Plex route](vs-plex.html) and the [Jellyfin route](vs-jellyfin.html). New to the program? Start at the [download page](download.html).
+
+## FAQ
+
+**Why are my movies not showing up in Kodi?**
+
+Usually the folder was added without a content type, or the scan could not match the file names. Set the content of the source to Movies, check the Event Log for skipped items, rename them as Title (Year) and scan again.
+
+**How do I add a network folder?**
+
+In Videos, Files, Add videos, choose Browse and pick the network protocol your NAS or computer uses, then the shared folder. Save the login so the library can reach the share every time the device starts.
+
+**How long does a library scan take?**
+
+The wiki puts it at about 30 seconds per movie on the first scan, so 400 movies can take more than an hour. Later updates only process new files.
+
+**Can movies and TV shows share one folder?**
+
+Each source has one content type, so keep movies and TV shows in separate folders and add each as its own source. Mixed folders confuse the information provider and lead to missed or wrong matches.
+
+**How do I make Kodi find new episodes automatically?**
+
+Turn on updating the library at startup in the media settings, or run Update library from the context menu after adding files. Either way, new episodes need correct season and episode numbers in their names.
+
+## Sources
+
+- [Kodi wiki: adding video sources](https://kodi.wiki/view/Adding_video_sources)
+- [Kodi home page: movies, TV shows and music library features](https://kodi.tv/)
+
+
+---
+
+# Kodi vs Plex: a player on your TV or a server for every screen
+
+URL: https://kodi-pc.github.io/vs-plex.html
+Updated: 2026-12-16
+
+Kodi vs Plex comes down to design: one plays files on the device in front of you, the other runs a server that streams to many apps. Here is how they differ on price, devices and streaming away from home.
+
+## Key facts
+
+- Price: Free vs free tier plus Plex Pass
+- Plex Pass: $6.99 a month, $69.99 a year
+- Lifetime Plex Pass: $749.99 since 1 July 2026
+- Remote streaming: Not built in vs pass required
+- Source code: Open (GPL) vs proprietary
+- Checked: 2026-12-16
+
+Choose Kodi if you want a free, open source player that shows your files on a TV with full control over the interface. Choose Plex if you want a server that streams your library to phones, smart TVs and browsers, including away from home, which now needs a Plex Pass or a Remote Watch Pass. Plex Pass costs $6.99 a month or $69.99 a year, and a new lifetime pass rose to $749.99 on 1 July 2026.
+
+## Two different designs
+
+The main difference in Kodi vs Plex is where the work happens. The open source media center is a player: it reads files from a disk or a network share and plays them on the screen it runs on, with its own library on each device. Plex splits the job. Plex Media Server runs on a computer or a NAS, organises the library once and streams it to Plex apps on phones, TVs, consoles and browsers.
+That makes the choice less either or than it looks. A household with one TV box and a NAS is well served by the player alone. A household that wants the same library on five screens and on a phone on the train needs a server.
+
+## Side by side
+
+|  | Kodi | Plex |
+|---|---|---|
+| Type | Media center player | Media server plus client apps |
+| Price | Free | Free tier; Plex Pass $6.99 a month or $69.99 a year |
+| Long term option | Not needed | Lifetime $749.99 since 1 July 2026; 5 year plan $249.99 |
+| Source code | Open, GPL 2.0 or later | Proprietary |
+| Account | None | Optional for basic use |
+| Your files at home | Yes, free | Yes, free |
+| Your files away from home | Not built in | Plex Pass or Remote Watch Pass |
+| Free ad supported films and live TV | No, only through add-ons | Yes |
+| Recording broadcast TV | Free with a PVR backend | Plex Pass required |
+| Apple TV and iPhone | Sideload or jailbreak | Store apps |
+
+## What each one costs
+
+The media center costs nothing in any form. Plex is free for playing your own media on your home network and for its ad supported films and live channels, but several features sit behind Plex Pass, among them remote streaming of personal video, recording of broadcast TV and mobile downloads. Plex Pass is $6.99 a month or $69.99 a year. The lifetime pass rose from $249.99 to $749.99 on 1 July 2026, when Plex also added a five year recurring plan at $249.99.
+Since 2025, watching a server remotely needs a Plex Pass on the server owner's account or on your own, or a cheaper Remote Watch Pass that covers only your account. When it announced the lifetime change, Plex said monthly and annual prices for both passes would stay unchanged.
+
+## Devices and setup
+
+Plex has store apps on most platforms, Apple TV and iPhone included, so installing a client is simple. The catch is the server, which needs a computer or NAS that stays on. The player runs without any server, but it is not in the Apple or LG stores, so those devices need sideloading; the [system requirements](system-requirements.html) list the routes.
+For live TV, the open source player works with free PVR backends such as Tvheadend or NextPVR and records at no cost if you have a tuner. Plex records broadcast TV with its own DVR, but only with a Plex Pass.
+
+## Using both together
+
+The two can run side by side. Plex Media Server serves phones and remote viewers, while the TV in the living room runs the player against the same folders on the NAS. Each keeps its own library database, so you set up the folders twice.
+If you want open source on the server side too, [Jellyfin](vs-jellyfin.html) is the closest free equivalent, and the [alternatives page](alternatives.html) lists more options. For the player itself, the [download page](download.html) has the official builds.
+
+## Which one to pick
+
+The answer depends on how many screens you have and where you watch.
+- Pick the player for one or two TVs, no subscription and full control over the interface
+- Pick Plex for many screens, phones and watching away from home
+- Pick both if the TV should use the player while phones use Plex
+
+## FAQ
+
+**Is Kodi better than Plex?**
+
+Neither is better in general. The media center is the stronger free player for a TV showing your own files, while Plex is the better choice for streaming one library to many devices and outside the home, which needs a paid pass.
+
+**Is Plex free?**
+
+Plex is free for local playback of your own media and for its ad supported films and live channels. Remote streaming of personal video, DVR recording and other features need a Plex Pass at $6.99 a month or $69.99 a year.
+
+**Can Kodi stream outside my home like Plex?**
+
+Not as a built in service. It plays files from local disks and network shares, so watching away from home needs your own VPN into the home network or a server such as Plex or Jellyfin.
+
+**How much is a lifetime Plex Pass now?**
+
+A new lifetime Plex Pass has cost $749.99 since 1 July 2026, up from $249.99. Plex added a five year recurring plan at $249.99 at the same time, and existing lifetime holders keep their benefits.
+
+**Can I use the two together?**
+
+Yes. Both can read the same media folders: Plex Media Server streams to phones and remote viewers while the living room TV runs the player. Each keeps its own library database.
+
+## Sources
+
+- [Plex support: free vs paid features](https://support.plex.tv/articles/202526943-plex-free-vs-paid/)
+- [Plex blog: new lifetime Plex Pass pricing](https://www.plex.tv/blog/new-lifetime-plex-pass-pricing/)
+- [Plex blog: important 2025 Plex updates on remote streaming](https://www.plex.tv/blog/important-2025-plex-updates/)
+- [Jellyfin documentation: introduction](https://jellyfin.org/docs/)
+- [Kodi home page: features and PVR backends](https://kodi.tv/)
+
+
+---
+
+# Kodi vs Jellyfin: two open source projects that work together
+
+URL: https://kodi-pc.github.io/vs-jellyfin.html
+Updated: 2026-12-16
+
+Kodi vs Jellyfin is less a contest than a question of fit. Both are free and open source; one is a player for the TV, the other a server for every screen, and Jellyfin offers two add-ons that connect them.
+
+## Key facts
+
+- Price: Both free
+- Licence: Both open source
+- Type: Player vs server
+- Server runs on: Linux, Windows, macOS, Docker
+- Connecting add-ons: Jellyfin for Kodi, JellyCon
+- Checked: 2026-12-16
+
+Choose Kodi alone if you play files on one or two TVs and want no server. Choose Jellyfin if you want one free, open source server that streams your library to browsers, phones and TVs, including outside the home. You can also run both, using Jellyfin's own add-ons to show the server's library inside the player.
+
+## Player and server
+
+In Kodi vs Jellyfin both projects are free and open source, so price decides nothing. Design does. The media center plays files on the device it runs on and builds a library there. Jellyfin calls itself a free software media system: a server that manages your media and streams it to client apps and web browsers. Its documentation presents it as an alternative to the proprietary Emby and Plex, and says the server and official clients are free to download.
+The Jellyfin server runs on Linux, Windows and macOS and in Docker containers. Its documentation warns that running the container on a Windows or macOS host is not supported and that some features, hardware transcoding among them, are known to break there, so a native install is recommended on those systems.
+
+## Side by side
+
+|  | Kodi | Jellyfin |
+|---|---|---|
+| Type | Media center player | Media server plus client apps |
+| Price | Free | Free |
+| Source code | Open, GPL 2.0 or later | Open source |
+| Server needed | No | Yes, on a PC, a NAS or in a container |
+| Where the library lives | On each device | Once, on the server |
+| Watching away from home | Not built in | Yes, through your own server |
+| Connecting the two | Install Jellyfin's add-ons | Its repository serves the add-ons |
+
+## Jellyfin inside the player: two add-ons
+
+Jellyfin publishes two add-ons for the media center through its own repository, and its documentation recommends installing that repository so they stay up to date. Once an add-on is installed, it asks for your server details within a few seconds. Because the repository is not the official one, it needs Unknown sources, as the [add-on guide](install-add-ons.html) explains.
+- Jellyfin for Kodi copies metadata from the Jellyfin libraries you choose into the player's local database, so the server's films behave like native library items. The documentation warns that it takes over that database and does not share it well with other tools.
+- JellyCon is the thin option: it browses the server live, switches users quickly, works alongside other sources and suits households with several servers or users.
+
+## Which setup fits
+
+Three setups cover most homes, and the player keeps its own library in the first one, built as described in [adding your own media](add-media.html).
+- One TV and files on a NAS: the player alone, no server
+- Phones, browsers and remote viewers: a Jellyfin server with its own apps
+- A server library with the player's interface on the TV: Jellyfin plus JellyCon or Jellyfin for Kodi
+If you would rather use a commercial server, the [Plex comparison](vs-plex.html) covers prices and passes, and the [alternatives list](alternatives.html) adds Emby and others.
+
+## Limits on each side
+
+The player has no server role. Your library lives on each device, and watched status does not follow you from room to room unless you set up sharing or let a Jellyfin add-on handle it. It also needs sideloading on Apple devices and LG televisions.
+Jellyfin needs a machine that stays on, and transcoding for devices that cannot play a format puts load on that machine. On Windows and macOS its documentation advises a native install rather than a container. To set up the player side, start at the [download page](download.html).
+
+## FAQ
+
+**Is Jellyfin better than Kodi?**
+
+They do different jobs. Jellyfin is a server that streams your library to many devices, while the media center is a player for the TV in front of you. For a single TV the player alone is simpler; for several screens and remote viewing, Jellyfin adds what the player lacks.
+
+**Can I use Jellyfin with Kodi?**
+
+Yes. Jellyfin offers two add-ons from its own repository: Jellyfin for Kodi, which syncs metadata into the local database, and JellyCon, which browses the server directly. Installing that repository needs Unknown sources turned on.
+
+**What is the difference between JellyCon and Jellyfin for Kodi?**
+
+Jellyfin for Kodi copies library metadata into the player's database so items behave like local ones, but it takes over that database. JellyCon reads the server live, works alongside other sources and suits several users or servers.
+
+**Are both free?**
+
+Yes. The player is free under the GPL 2.0 or later licence, and Jellyfin's documentation says the server and official clients are free to download. Neither requires an account with a company.
+
+**Do I need a server to use the player?**
+
+No. The player reads files directly from local drives and network shares and builds its own library. A server such as Jellyfin is only needed if you want the same library on many devices or outside the home.
+
+## Sources
+
+- [Jellyfin documentation: introduction](https://jellyfin.org/docs/)
+- [Jellyfin documentation: Kodi add-ons](https://jellyfin.org/docs/general/clients/kodi/)
+- [Kodi home page: what the media center does](https://kodi.tv/)
+
+
+---
+
+# Kodi alternatives: six media players and servers compared
+
+URL: https://kodi-pc.github.io/alternatives.html
+Updated: 2026-12-16
+
+The right Kodi alternatives depend on what you want to change: a server for every screen, a simpler player, or an app that works on Apple devices without sideloading. Here are six options and what each is for.
+
+## Key facts
+
+- Free and open source: Jellyfin, VLC, MediaPortal
+- Free tier plus paid: Plex, Emby, Infuse
+- Servers for many screens: Plex, Jellyfin, Emby
+- Apple devices only: Infuse
+- Windows only: MediaPortal
+- Checked: 2026-12-16
+
+The closest Kodi alternatives are Jellyfin, a free open source media server, and Plex, a server with a free tier and a paid Plex Pass. For simple playback without a library, VLC is free on every major platform. On Apple devices Infuse avoids sideloading, and on a Windows TV PC MediaPortal is a free, open source media center.
+
+## Why look for an alternative
+
+Kodi alternatives make sense in three situations: you want to watch the same library on phones and away from home, you find a player that needs this much configuration too much work, or your device is an Apple TV, an iPhone or an LG TV where installing it means sideloading. Each situation points to a different kind of program.
+If none of those applies, the original may still be the best fit; the [review](review.html) sets out its strengths and limits.
+
+## The options at a glance
+
+| Program | Type | Price | Platforms |
+|---|---|---|---|
+| Plex | Server and apps | Free tier; Plex Pass $6.99 a month | Server on a PC or NAS; apps on most devices |
+| Jellyfin | Server and apps | Free, open source | Server on Linux, Windows, macOS, Docker |
+| Emby | Server and apps | Free version; paid Emby Premiere | Server and client apps |
+| VLC media player | Player | Free, open source | Windows, macOS, Linux, Android, iOS |
+| Infuse | Player for Apple devices | Free app; paid Infuse Pro | iPhone, iPad, Apple TV, Mac, Vision Pro |
+| MediaPortal | Media center for Windows | Free, open source (GPL) | Windows 7 to 11 |
+
+## Servers: Plex, Jellyfin and Emby
+
+Plex organises your files once on a server and streams them to apps on phones, TVs and browsers, and it adds free ad supported films and live channels. Local playback is free; remote streaming of your own video, DVR recording and downloads need Plex Pass at $6.99 a month or $69.99 a year. The [Plex comparison](vs-plex.html) has the full picture.
+Jellyfin does the same job as free software, and its documentation calls it an alternative to the proprietary Emby and Plex. It also offers two add-ons that bring its library into the player, covered in the [Jellyfin comparison](vs-jellyfin.html). Emby is a commercial server with a free version and a paid Premiere licence for one household, sold monthly, yearly or for life according to its documentation.
+
+## Players: VLC, Infuse and MediaPortal
+
+VLC media player, from the non profit VideoLAN, plays most video and audio files on Windows, macOS, Linux, Android and iOS. It has no library with posters and episode guides, so it suits people who simply want to open a file. VideoLAN asks users to download it only from videolan.org because of scam sites.
+Infuse, from Firecore, is a player for iPhone, iPad, Apple TV, Mac and Vision Pro that builds a library from your files or from a Plex, Jellyfin or Emby server. The paid Pro tier adds features, and one subscription covers all your Apple devices. MediaPortal is a free, open source media center for Windows PCs connected to a TV, with TV recording built into its server; MediaPortal 2 is at version 2.5 and runs on Windows 7 to 11.
+
+## When the original is still the right choice
+
+Stay with the open source media center if you want no server, no account and no subscription, if you like to change the interface with skins, or if a Raspberry Pi or an Android TV box is your living room device. It also combines with the servers above rather than competing with them, since Jellyfin and Plex can read the same folders. Check the [system requirements](system-requirements.html) first, then get it from the [official download page](download.html).
+
+## FAQ
+
+**What is the best free alternative to Kodi?**
+
+For a server that streams to every screen, Jellyfin is free and open source, with the server and official clients free to download. For simple playback of single files, VLC media player is free on Windows, macOS, Linux, Android and iOS.
+
+**What can I use instead of Kodi on Apple TV?**
+
+Infuse is built for Apple TV, iPhone, iPad and Mac and is in the App Store, so no jailbreak is needed. Plex also has an Apple TV app if you run a Plex server at home.
+
+**Is Plex an alternative?**
+
+Partly. Plex is a server with client apps, so it replaces the player's library and adds streaming outside the home, but it needs a computer or NAS running the server and a Plex Pass for remote streaming of your own video.
+
+**Is VLC a real alternative?**
+
+Only for playback. VLC opens and plays files on Windows, macOS, Linux, Android and iOS, but it has no TV library with artwork and episode guides and no live TV guide.
+
+**Is there an option for a Windows TV PC?**
+
+MediaPortal was built for Windows PCs connected to a TV and is free and open source under the GPL. MediaPortal 2 version 2.5 runs on Windows 7 to 11 and includes TV recording.
+
+## Sources
+
+- [Jellyfin documentation: introduction](https://jellyfin.org/docs/)
+- [VideoLAN: about the organisation and VLC](https://www.videolan.org/videolan/)
+- [Firecore: Infuse product page](https://firecore.com/infuse)
+- [MediaPortal home page: free Windows media center](https://www.team-mediaportal.com/)
